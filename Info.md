@@ -3,8 +3,8 @@
 So Idea behind this project to visualize the Soccer players,Clubs progress rate in a cool and informative way.Similarly we will use machine learning to Predict the Player traits and ability of any player.
 
 **Phase1:**  
-* 1)Player wise Data visualization by their traits. (Eg: Visualize the data by Top Great Long passer Players )  
-* 2)Clubs Wise Data Visualization.(Eg:Home Ground success rate, Away Success rate)
+* Player wise Data visualization by their traits. (Eg: Visualize the data by Top Great Long passer Players )  
+* Clubs Wise Data Visualization.(Eg:Home Ground success rate, Away Success rate)
 
 **Phase2:** **(Deep learning using TensorFlow)**  
 
